@@ -18,7 +18,7 @@ export default function Home() {
       }
       setState(data);
     } catch (e) {
-      setError("Could not reach backend. Is FastAPI running on :8000?");
+      setError("Could not reach backend. Is the Render API running?");
     }
   }
 
