@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://blackjack-api-0tyo.onrender.com";
 
 export default function Home() {
   const [state, setState] = useState(null);
